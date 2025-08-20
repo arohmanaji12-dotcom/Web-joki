@@ -289,7 +289,7 @@
 <!-- Footer -->
 <footer>
   <p>© 2025 Joki Project | Dibuat dengan teknologi modern 🚀</p>
-  <p>Hubungi kami: <a href="https://wa.me/6281234567890" style="color:#00eaff">WhatsApp</a> | <a href="#" style="color:#00eaff">Instagram</a></p>
+  <p>Hubungi kami: <a href="https://wa.me/6287819609425" style="color:#00eaff">WhatsApp</a> | <a href="#" style="color:#00eaff">Instagram</a></p>
 </footer>
 
 <!-- Popup Form -->
